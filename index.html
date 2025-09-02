@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Club | Join Us!</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #e3ffe6 0%, #a8ff78 100%);
+            margin: 0;
+            padding: 0;
+            color: #234f1e;
+        }
+        header {
+            background-color: #3cb371;
+            color: white;
+            padding: 2rem 1rem 1rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0.5rem 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 0;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 16px;
+            padding: 2rem 2.5rem;
+            box-shadow: 0 4px 20px rgba(60,179,113,0.08);
+        }
+        .mission {
+            margin-bottom: 2rem;
+        }
+        .mission h2 {
+            color: #3cb371;
+            margin-top: 0;
+        }
+        .activities {
+            margin-bottom: 2rem;
+        }
+        .activities ul {
+            padding-left: 1.2rem;
+        }
+        .join-section {
+            text-align: center;
+        }
+        .join-section h2 {
+            color: #3cb371;
+        }
+        .join-form {
+            display: inline-block;
+            margin-top: 1rem;
+            background: #f1fff5;
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(60,179,113,0.05);
+        }
+        .join-form input, .join-form textarea {
+            width: 100%;
+            padding: 0.5rem;
+            margin: 0.4rem 0 1rem 0;
+            border: 1px solid #b7e3c1;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .join-form button {
+            background-color: #3cb371;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 0.7rem 1.5rem;
+            font-size: 1.1rem;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .join-form button:hover {
+            background-color: #256d46;
+        }
+        .coordinator {
+            margin: 2rem 0 1.5rem 0;
+            background: #eaffea;
+            border-left: 4px solid #3cb371;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1.08rem;
+            display: flex;
+            align-items: center;
+        }
+        .coordinator .icon {
+            font-size: 2rem;
+            margin-right: 1rem;
+            color: #3cb371;
+        }
+        .coordinator strong {
+            display: block;
+            color: #228B22;
+            font-size: 1.15rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.2rem 0;
+            background: #288d4c;
+            color: #fff;
+            margin-top: 3rem;
+            letter-spacing: 1px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 1rem;
+            }
+            .coordinator {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .coordinator .icon {
+                margin-bottom: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://cdn-icons-png.flaticon.com/512/2920/2920067.png" alt="Eco Club Logo" width="80" style="border-radius: 50%;box-shadow:0 2px 8px #256d4640;">
+        <h1>Eco Club</h1>
+        <p>Together for a Greener Tomorrow!</p>
+    </header>
+    <div class="container">
+        <section class="mission">
+            <h2>Our Mission</h2>
+            <p>
+                The Eco Club is dedicated to promoting environmental awareness and sustainable practices among students. We believe that small actions can make a big difference in preserving our planet for future generations.
+            </p>
+        </section>
+
+        <section class="coordinator">
+            <span class="icon">👤</span>
+            <div>
+                <strong>Club Coordinator</strong>
+                Name: Dr. Priya Sharma<br>
+                Phone: <a href="tel:+919876543210" style="color: #228B22; text-decoration: underline;">+91 98765 43210</a>
+            </div>
+        </section>
+
+        <section class="activities">
+            <h2>What We Do</h2>
+            <ul>
+                <li>Organize tree plantation drives and campus clean-ups</li>
+                <li>Host workshops on recycling and waste management</li>
+                <li>Celebrate eco-friendly festivals and events</li>
+                <li>Run awareness campaigns on energy and water conservation</li>
+                <li>Collaborate with local communities for environmental projects</li>
+            </ul>
+        </section>
+
+        <section class="join-section">
+            <h2>Join the Eco Club!</h2>
+            <p>
+                Are you passionate about the environment? Do you want to make a positive impact in your community? Become a member of the Eco Club and be the change!
+            </p>
+            <form class="join-form" autocomplete="off" onsubmit="showThankYou(event)">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="3" placeholder="Tell us why you want to join (optional)"></textarea>
+                <button type="submit">Join Now</button>
+            </form>
+            <div id="thankyou" style="display:none; margin-top:1.2rem; color:#228B22; font-weight:600; font-size:1.1rem;">
+                Thank you for your interest in joining the Eco Club! We will get in touch with you soon.
+            </div>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025 Eco Club | Let's make Earth greener, together!
+    </footer>
+    <script>
+      function showThankYou(e) {
+        e.preventDefault();
+        document.querySelector('.join-form').style.display = 'none';
+        document.getElementById('thankyou').style.display = 'block';
+      }
+    </script>
+</body>
+  </html>
